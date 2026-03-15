@@ -1,0 +1,45 @@
+Package: autocalbr
+Title: Automated Calibration for NWSRFS Hydrologic Models
+Version: 0.1.0
+Authors@R: c(
+    person("Cameron", "Bracken", email = "cameron.bracken@pnnl.gov",
+           role = c("aut", "cre"), comment = c(ORCID = "0000-0003-1917-402X")),
+    person("Geoffrey", "Walters", role = "aut"))
+Description: Automated calibration framework for National Weather Service River
+    Forecast System (NWSRFS) hydrologic models using Evolving Dynamically
+    Dimensioned Search (EDDS). Provides objective functions, model wrappers,
+    and postprocessing tools for SAC-SMA/Snow-17 model calibration.
+License: Apache License (>= 2)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends:
+    R (>= 4.1.0)
+Imports:
+    argparser,
+    crayon,
+    data.table,
+    digest,
+    dplyr,
+    dtplyr,
+    ggplot2,
+    ggthemes,
+    grid,
+    gridExtra,
+    hydroGOF,
+    lubridate,
+    nwsrfsr,
+    parallel,
+    plotly,
+    readr,
+    rlang,
+    rmarkdown,
+    rtop,
+    stats,
+    stringr,
+    tibble,
+    tidyr,
+    tools,
+    vctrs
+Remotes:
+    NOAA-NWRFC/nwsrfs-hydro-models:nwsrfs_r
